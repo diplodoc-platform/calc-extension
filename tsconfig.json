@@ -1,12 +1,12 @@
 {
   "compilerOptions": {
     "target": "ES2021",
-    "module": "CommonJS",
+    "module": "NodeNext",
     "strict": true,
     "declaration": true,
     "outDir": "lib",
     "skipLibCheck": true,
-    "moduleResolution": "Node"
+    "moduleResolution": "NodeNext"
   },
   "include": [
     "src/**/*.ts"

@@ -34,3 +34,5 @@ npm test
 
 `npm run build` compiles TypeScript into `lib/`. The `prepare` script also builds
 when installing this package from Git. Pin a tag or commit when using it in CI.
+In an npm workspace, run `npm run build` in the extension after the CLI and its
+type declarations are built. Workspace installation skips the automatic build.

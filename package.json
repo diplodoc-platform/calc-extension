@@ -9,15 +9,15 @@
   ],
   "scripts": {
     "build": "tsc",
-    "prepare": "npm run build",
+    "prepare": "node scripts/prepare.cjs",
     "test": "npm run build && node --test test/*.cjs"
   },
   "dependencies": {
     "mathjs": "^15.2.0"
   },
   "devDependencies": {
-    "typescript": "~5.7.3",
-    "@diplodoc/cli": "5.71.0"
+    "typescript": "~5.9.3",
+    "@diplodoc/cli": "^5.71.0"
   },
   "engines": {
     "node": ">=18"
