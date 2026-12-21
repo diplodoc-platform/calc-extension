@@ -16,7 +16,7 @@
     "mathjs": "^15.2.0"
   },
   "devDependencies": {
-    "typescript": "~5.9.3",
+    "typescript": "6.0.3",
     "@diplodoc/cli": "^5.71.0"
   },
   "engines": {

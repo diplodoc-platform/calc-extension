@@ -4,6 +4,7 @@
     "module": "NodeNext",
     "strict": true,
     "declaration": true,
+    "rootDir": "src",
     "outDir": "lib",
     "skipLibCheck": true,
     "moduleResolution": "NodeNext"
